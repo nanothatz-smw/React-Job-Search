@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Tech Asia",
+    "location": "Singapore",
+    "type": "Full Time",
+    "description": "Looking for a React developer with Tailwind experience."
+  },
+  {
+    "id": 2,
+    "title": "UI Engineer",
+    "company": "Startup SG",
+    "location": "Remote",
+    "type": "Contract",
+    "description": "Build modern UI using React and CSS frameworks."
+  }
+]
